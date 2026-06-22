@@ -1,0 +1,65 @@
+{
+  "email": "your.email@gmail.com",
+  "app_password": "your-16-char-app-password",
+
+  "your_name": "Your Name",
+  "your_school": "Your School",
+  "your_major": "Your Major",
+  "your_year": "student",
+  "your_skills": "full-stack web, machine learning, data engineering, infrastructure, and security",
+  "your_linkedin": "linkedin.com/in/your-profile",
+  "your_github": "github.com/your-username",
+  "your_website": "your-website.example",
+
+  "resume_path": "./resume.pdf",
+
+  "subject_template": "Quick question - {company}",
+  "body_template": "My name is {your_name} and I'm a {your_school} student studying {your_major}.\n\n{interest_line} I've worked on software projects related to {your_skills}, and I'm looking for an opportunity to contribute and learn at a startup this summer.\n\nI'd love to help however I can. I've attached my resume and would be grateful for the chance to chat if there might be a fit.\n\nBest,\n\n{your_name}\nLinkedIn: {your_linkedin}\nGitHub: {your_github}\nWebsite: {your_website}",
+
+  "max_contacts_per_company": 1,
+  "max_contacts_per_domain": 2,
+
+  "linkedin_school": "Your School",
+  "linkedin_daily_limit": 20,
+
+  "interest_keywords": [
+    "full-stack",
+    "machine learning",
+    "cybersecurity",
+    "security",
+    "nlp",
+    "llm",
+    "ai agent",
+    "infrastructure",
+    "fintech",
+    "ai safety"
+  ],
+
+  "primary_locations": [
+    "Bay Area",
+    "San Francisco",
+    "San Jose",
+    "Palo Alto",
+    "Mountain View",
+    "Sunnyvale",
+    "Berkeley",
+    "Oakland",
+    "Redwood City",
+    "Menlo Park",
+    "San Mateo",
+    "Santa Clara"
+  ],
+  "preferred_locations": [
+    "California",
+    "Remote",
+    "South Bay",
+    "Silicon Valley",
+    "Peninsula"
+  ],
+
+  "seconds_between_emails": 3,
+  "send_jitter_seconds": 2,
+  "max_emails_per_run": 100,
+  "max_emails_per_day": 550,
+  "max_failures_per_run": 3
+}

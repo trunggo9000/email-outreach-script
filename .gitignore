@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local profile, credentials, and personal attachments
+.env
+info.json
+*.pdf
+
+# Generated outreach outputs
+*.log
+sent_log.json
+preview_emails.csv
+linkedin_daily_plan.csv
+outreach_targets.csv
+data/*.csv
+data/sent_log.json
+data/.send.lock
